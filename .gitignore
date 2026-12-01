@@ -1,0 +1,9 @@
+# Python environment and editor files
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Not part of the presentation
+_archive/
+*.zip
